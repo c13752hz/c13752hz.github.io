@@ -6,7 +6,7 @@
   <title>about | Rebecca (Yuxin) Bao</title>
   <meta name="author" content="Rebecca (Yuxin) Bao" />
   <meta name="description" content="Rebecca (Yuxin) Bao is a Computer Science undergraduate at UCLA working on autonomous driving simulation, cooperative perception, and end-to-end driving policy evaluation." />
-  <meta name="keywords" content="Rebecca Bao, Yuxin Bao, UCLA, VAIL Lab, Mobility Lab, autonomous driving, BridgeSim" />
+  <meta name="keywords" content="Rebecca Bao, Yuxin Bao, UCLA, VAIL Lab, Mobility Lab, autonomous driving, BridgeSim, NavSafe" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -315,7 +315,7 @@
       <div class="tag">Undergraduate Researcher · UCLA Computer Science</div>
 
       <p>
-        I am a third-year Computer Science undergraduate at the
+        I am a fourth-year Computer Science undergraduate at the
         <a href="https://www.ucla.edu/">University of California, Los Angeles (UCLA)</a>,
         currently working as a research assistant at the
         <a href="https://vail-ucla.github.io">VAIL Lab</a> with
@@ -334,6 +334,14 @@
     <table class="news-table">
       <tbody>
         <tr>
+          <td class="news-date">Sep 2026</td>
+          <td>Released <a href="https://navsafe-vail.github.io"><em>NavSafe-&infin;</em></a>, a photorealistic closed-loop safety benchmark for end-to-end driving (co-first author). Paper, code, and toolbox are public.</td>
+        </tr>
+        <tr>
+          <td class="news-date">Sep 2026</td>
+          <td>Paper <a href="https://vail-ucla.github.io/BridgeSim/"><em>BridgeSim</em></a> accepted at <strong>CoRL 2026</strong>.</td>
+        </tr>
+        <tr>
           <td class="news-date">Aug 2025</td>
           <td>Paper <em>CDA-SimBoost</em> accepted at <strong>IEEE ITSC 2025</strong>.</td>
         </tr>
@@ -350,15 +358,34 @@
     <ul class="pub-list">
 
       <li class="pub">
+        <div class="pub-thumb"><img src="img/navsafe_teaser.png" alt="NavSafe-&infin; teaser" style="object-position: left center;"></div>
+        <div>
+          <span class="pub-venue">PREPRINT · 2026</span>
+          <div class="pub-title">NavSafe-&infin;: Benchmarking Closed-Loop Driving Safety in Photorealistic Environments</div>
+          <div class="pub-authors">
+            <span class="me">Yuxin Bao*</span>, Hongwei Ruan*, Luobin Wang&dagger;, Seth Z. Zhao&dagger;, Ziyang Leng, Zihan Zhang,
+            Yu Zeng, Rowan McAllister, Henrik Christensen, Bolei Zhou
+          </div>
+          <div class="pub-meta">Photorealistic closed-loop safety benchmark with 28 traffic-safety event types and 280 scenarios reconstructed from real driving logs; evaluates 20 end-to-end driving policies.</div>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2609.26618">Paper</a>
+            <a href="https://github.com/VAIL-UCLA/NavSafe-infty">Code</a>
+            <a href="https://navsafe-vail.github.io">Project</a>
+            <a href="https://huggingface.co/datasets/c13752hz/NavSafe">HF Dataset</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pub">
         <div class="pub-thumb"><img src="img/bridgesim.png" alt="BridgeSim teaser"></div>
         <div>
-          <span class="pub-venue">UNDER REVIEW · CoRL 2026</span>
+          <span class="pub-venue">CoRL 2026</span>
           <div class="pub-title">BridgeSim: Unveiling the OL-CL Gap in End-to-End Autonomous Driving</div>
           <div class="pub-authors">
-            Seth Z. Zhao*, Luobin Wang*, Abhijit Ravichandran,
-            <span class="me">Yuxin Bao</span>, Ziyang Leng, Honglin He, Zewei Zhou, Xu Han, et al., Bolei Zhou
+            Seth Z. Zhao*, Luobin Wang*, Hongwei Ruan, <span class="me">Yuxin Bao</span>, Yilan Chen, Ziyang Leng,
+            Abhijit Ravichandran, Honglin He, Zewei Zhou, Xu Han, et al., Bolei Zhou
           </div>
-          <div class="pub-meta">Cross-simulator closed-loop evaluation platform for end-to-end driving policies, built on MetaDrive.</div>
+          <div class="pub-meta">In <em>Conference on Robot Learning (CoRL)</em>, 2026. Cross-simulator closed-loop evaluation platform for end-to-end driving policies, built on MetaDrive.</div>
           <div class="pub-links">
             <a href="https://arxiv.org/abs/2604.10856">Paper</a>
             <a href="https://github.com/VAIL-UCLA/BridgeSim">Code</a>
@@ -369,7 +396,7 @@
       </li>
 
       <li class="pub">
-        <div class="pub-thumb"><img src="img/cdasimboost.png" alt="CDA-SimBoost"></div>
+        <div class="pub-thumb"><img src="img/cdasimboost.png" alt="CDA-SimBoost" style="object-position: left center;"></div>
         <div>
           <span class="pub-venue">IEEE ITSC 2025</span>
           <div class="pub-title">CDA-SimBoost: A Unified Framework Bridging Real Data and Simulation for Infrastructure-Based CDA Systems</div>
@@ -378,7 +405,7 @@
           </div>
           <div class="pub-meta">In <em>IEEE International Conference on Intelligent Transportation Systems (ITSC)</em>, 2025.</div>
           <div class="pub-links">
-            <a href="https://arxiv.org/abs/2507.19707">Paper</a>
+            <a href="https://doi.org/10.1109/ITSC60802.2025.11423619">Paper</a>
             <a href="https://github.com/zhz03/CDA-SimBoost">Code</a>
           </div>
         </div>
@@ -387,12 +414,12 @@
       <li class="pub">
         <div class="pub-thumb rfuse">RFuse</div>
         <div>
-          <span class="pub-venue">UNDER REVIEW · TRC 2026</span>
+          <span class="pub-venue">IN SUBMISSION</span>
           <div class="pub-title">RFuse: Query-Based Cross-Voxel Cross-Agent Fusion for Sparse Radar Representations</div>
           <div class="pub-authors">
             Z. Meng, Z. Zheng, <span class="me">Y. Bao</span>, J. Liu, J. Ma
           </div>
-          <div class="pub-meta">Submitted to <em>Transportation Research Part C</em>, manuscript TRC-26-00024.</div>
+          <div class="pub-meta">Query-based sparse fusion for radar-based V2X cooperative perception, with V2X-RFuse, a large-scale synthetic radar dataset with full 360° coverage; also generalizes to LiDAR.</div>
         </div>
       </li>
 

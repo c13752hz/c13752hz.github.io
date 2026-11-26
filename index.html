@@ -204,7 +204,6 @@
     }
     .pub-thumb.bridgesim { background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); color: white; font-size: 1rem; }
     .pub-thumb.cda { background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); color: white; font-size: 1rem; }
-    .pub-thumb.rfuse { background: linear-gradient(135deg, #fc466b 0%, #3f5efb 100%); color: white; font-size: 1rem; }
     .pub-thumb.live2sim { background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%); color: white; font-size: 1rem; }
     .pub-venue {
       display: inline-block;
@@ -334,6 +333,10 @@
     <table class="news-table">
       <tbody>
         <tr>
+          <td class="news-date">Nov 2026</td>
+          <td><em>NavSafe-&infin;</em> will be presented at the <strong>CoRL 2026 G4DWM-AD Workshop</strong>.</td>
+        </tr>
+        <tr>
           <td class="news-date">Sep 2026</td>
           <td>Released <a href="https://navsafe-vail.github.io"><em>NavSafe-&infin;</em></a>, a photorealistic closed-loop safety benchmark for end-to-end driving (co-first author). Paper, code, and toolbox are public.</td>
         </tr>
@@ -360,11 +363,11 @@
       <li class="pub">
         <div class="pub-thumb"><img src="img/navsafe_teaser.png" alt="NavSafe-&infin; teaser" style="object-position: left center;"></div>
         <div>
-          <span class="pub-venue">PREPRINT · 2026</span>
+          <span class="pub-venue">UNDER REVIEW · ICLR 2027</span>
           <div class="pub-title">NavSafe-&infin;: Benchmarking Closed-Loop Driving Safety in Photorealistic Environments</div>
           <div class="pub-authors">
-            <span class="me">Yuxin Bao*</span>, Hongwei Ruan*, Luobin Wang&dagger;, Seth Z. Zhao&dagger;, Ziyang Leng, Zihan Zhang,
-            Yu Zeng, Rowan McAllister, Henrik Christensen, Bolei Zhou
+            <span class="me">Y. Bao*</span>, H. Ruan*, L. Wang&dagger;, S. Z. Zhao&dagger;, Z. Leng, Z. Zhang,
+            Y. Zeng, R. McAllister, H. Christensen, B. Zhou
           </div>
           <div class="pub-meta">Photorealistic closed-loop safety benchmark with 28 traffic-safety event types and 280 scenarios reconstructed from real driving logs; evaluates 20 end-to-end driving policies.</div>
           <div class="pub-links">
@@ -377,13 +380,30 @@
       </li>
 
       <li class="pub">
+        <div class="pub-thumb"><img src="img/autoagent0_teaser.png" alt="AutoAgent0 teaser"></div>
+        <div>
+          <span class="pub-venue">UNDER REVIEW · ICLR 2027</span>
+          <div class="pub-title">AutoAgent0: An Agentic Runtime for Safe Closed-Loop Driving</div>
+          <div class="pub-authors">
+            J. Liu, S. Z. Zhao, Z. Zhou, A. Huerta, A. Bayer-Calvert,
+            <span class="me">Y. Bao</span>, H. Lin, R. Spataru, Z. Cui, Y. Hong, B. Zhou, J. Ma
+          </div>
+          <div class="pub-meta">A verify-and-recover runtime wrapped around a frozen driving expert, improving closed-loop safety without retraining.</div>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2610.18866">Paper</a>
+            <a href="https://jiagengliu02.github.io/AutoAgent0/">Project</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pub">
         <div class="pub-thumb"><img src="img/bridgesim.png" alt="BridgeSim teaser"></div>
         <div>
           <span class="pub-venue">CoRL 2026</span>
           <div class="pub-title">BridgeSim: Unveiling the OL-CL Gap in End-to-End Autonomous Driving</div>
           <div class="pub-authors">
-            Seth Z. Zhao*, Luobin Wang*, Hongwei Ruan, <span class="me">Yuxin Bao</span>, Yilan Chen, Ziyang Leng,
-            Abhijit Ravichandran, Honglin He, Zewei Zhou, Xu Han, et al., Bolei Zhou
+            S. Z. Zhao*, L. Wang*, H. Ruan, <span class="me">Y. Bao</span>, Y. Chen, Z. Leng,
+            A. Ravichandran, H. He, Z. Zhou, X. Han, A. Peri, Z. Huang, P. Desai, H. Christensen, J. Ma, B. Zhou
           </div>
           <div class="pub-meta">In <em>Conference on Robot Learning (CoRL)</em>, 2026. Cross-simulator closed-loop evaluation platform for end-to-end driving policies, built on MetaDrive.</div>
           <div class="pub-links">
@@ -412,12 +432,38 @@
       </li>
 
       <li class="pub">
-        <div class="pub-thumb rfuse">RFuse</div>
+        <div class="pub-thumb"><img src="img/agentic_dagger_teaser.png" alt="Agentic DAgger teaser"></div>
         <div>
-          <span class="pub-venue">IN SUBMISSION</span>
+          <span class="pub-venue">UNDER REVIEW · RSS 2027</span>
+          <div class="pub-title">Agentic DAgger: Self-Improving Interactive Imitation Learning via Agentic Harness</div>
+          <div class="pub-authors">
+            S. Z. Zhao, C. Shih, <span class="me">Y. Bao</span>, H. Ruan, H. Cai, L. Wang, C. Xu, B. Zhou
+          </div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-thumb"><img src="img/early_readability_teaser.png" alt="Early Readability teaser"></div>
+        <div>
+          <span class="pub-venue">UNDER REVIEW · ICRA 2027</span>
+          <div class="pub-title">Early Readability of Trajectory Quality in Diffusion Driving Planners</div>
+          <div class="pub-authors">
+            X. Zhang, Z. Leng, <span class="me">Y. Bao</span>, Z. Zhao, B. Zhou, X. Zhou
+          </div>
+          <div class="pub-meta">Linear probes show final trajectory quality is readable from the first denoising step of pretrained diffusion planners.</div>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2611.19684">Paper</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-thumb"><img src="img/rfuse_teaser.png" alt="RFuse teaser"></div>
+        <div>
+          <span class="pub-venue">UNDER REVIEW · IEEE IoT-J</span>
           <div class="pub-title">RFuse: Query-Based Cross-Voxel Cross-Agent Fusion for Sparse Radar Representations</div>
           <div class="pub-authors">
-            Z. Meng, Z. Zheng, <span class="me">Y. Bao</span>, J. Liu, J. Ma
+            Z. Meng, Z. Zheng, <span class="me">Y. Bao</span>, J. Liu, M. Hua, X. Xia, J. Ma
           </div>
           <div class="pub-meta">Query-based sparse fusion for radar-based V2X cooperative perception, with V2X-RFuse, a large-scale synthetic radar dataset with full 360° coverage; also generalizes to LiDAR.</div>
         </div>

@@ -88,6 +88,33 @@
     }
     .nav-links a.current { border-bottom-color: var(--text); }
     .nav-links a:hover { color: var(--accent); }
+    .nav-links a.nav-misc {
+      color: var(--accent);
+      font-weight: 500;
+      background: rgba(181, 9, 172, .08);
+      padding: .2rem .75rem;
+      border-radius: 3px;
+      border-bottom: none;
+      transition: background .15s, color .15s;
+    }
+    .nav-links a.nav-misc:hover,
+    .nav-links a.nav-misc.current { background: var(--accent); color: var(--bg); }
+    [data-theme="dark"] .nav-links a.nav-misc { background: rgba(244, 182, 240, .14); }
+    [data-theme="dark"] .nav-links a.nav-misc:hover,
+    [data-theme="dark"] .nav-links a.nav-misc.current { background: var(--accent); color: var(--bg); }
+    /* the way into misc, under Skills: a rule, then the button centred */
+    .misc-cta-row { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border); text-align: center; }
+    .misc-cta {
+      display: inline-flex; align-items: center; gap: .6rem;
+      padding: .7rem 1.2rem; border-radius: 3px; text-decoration: none;
+      color: var(--accent); background: rgba(181, 9, 172, .08); border: 1px solid rgba(181, 9, 172, .25);
+      font-weight: 500; transition: background .15s, color .15s, transform .15s;
+    }
+    .misc-cta:hover { background: var(--accent); color: var(--bg); transform: translateY(-1px); }
+    .misc-cta .arrow { transition: transform .15s; }
+    .misc-cta:hover .arrow { transform: translateX(3px); }
+    [data-theme="dark"] .misc-cta { background: rgba(244, 182, 240, .12); border-color: rgba(244, 182, 240, .3); }
+    [data-theme="dark"] .misc-cta:hover { background: var(--accent); color: var(--bg); }
     .nav-divider {
       width: 1px;
       height: 1.1rem;
@@ -294,6 +321,7 @@
       <a href="#news">news</a>
       <a href="#publications">publications</a>
       <a href="#skills">skills</a>
+      <a class="nav-misc" href="misc/">misc</a>
       <div class="nav-divider"></div>
       <a class="nav-icon" href="mailto:c13752hz@g.ucla.edu" title="Email"><i class="fas fa-envelope"></i></a>
       <a class="nav-icon" href="https://github.com/c13752hz" title="GitHub"><i class="fab fa-github"></i></a>
@@ -494,6 +522,9 @@
       <span class="chip">Haskell</span>
       <span class="chip">Lisp</span>
       <span class="chip">3D CAD (Shapr3D)</span>
+    </div>
+    <div class="misc-cta-row">
+      <a class="misc-cta" href="misc/">Outside of research: come see my desk <span class="arrow">→</span></a>
     </div>
   </section>
 
